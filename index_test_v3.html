@@ -1,135 +1,257 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="de">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>24 nette Momente – Winterwald Edition 2026</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
 
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Playfair Display', serif;
+    min-height:100vh;
+
+    background-image:url("WinterwaldEdition2026/Hintergruende/HintergrundStartseiteWinterwald.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+h1{
+    margin-top:30px;
+    margin-bottom:30px;
+    color:white;
+    text-shadow:0 0 10px rgba(0,0,0,0.7);
+    font-size:2.4rem;
+    text-align:center;
+}
+
+.baum{
+    width:min(1200px,95%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:22px;
+    padding-bottom:50px;
+}
+
+.reihe{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:nowrap;
+    gap:18px;
+}
+
+.tuerchen{
+    display:block;
+    transition:transform .25s ease;
+}
+
+.tuerchen:hover{
+    transform:scale(1.08);
+}
+
+.tuerchen img{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+.standard{
+    width:92px;
+}
+
+.nikolaus{
+    width:120px;
+}
+
+.heiligabend{
+    width:150px;
+}
+
+@media (max-width:900px){
+
+    .standard{
+        width:78px;
+    }
+
+    .nikolaus{
+        width:105px;
+    }
+
+    .heiligabend{
+        width:135px;
+    }
+
+    .reihe{
+        gap:12px;
+    }
+}
+
+@media (max-width:600px){
+
+    h1{
+        font-size:1.8rem;
+        margin-top:20px;
+        margin-bottom:20px;
+    }
+
+    .standard{
+        width:62px;
+    }
+
+    .nikolaus{
+        width:86px;
+    }
+
+    .heiligabend{
+        width:115px;
+    }
+
+    .reihe{
+        gap:8px;
+    }
+}
+</style>
 </head>
 
-<body style="margin:0; background-color:#123b2f;">
+<body>
 
-<div style="position:relative; max-width:1200px; margin:auto;">
+<h1>24 nette Momente</h1>
 
-    <img src="Winterwald_Edition_2026/Hintergruende/Hintergrund_Startseite_Winterwald.jpg"
-         style="width:100%; display:block;">
+<div class="baum">
 
-    <h1 style="
-        position:absolute;
-        top:4%;
-        width:100%;
-        text-align:center;
-        color:#f5d37a;
-        font-size:58px;
-        font-family:'Playfair Display', serif;
-        font-weight:500;
-        letter-spacing:2px;
-        text-shadow:2px 2px 8px rgba(0,0,0,0.65);
-        margin:0;
-    ">
-        24 nette Momente
-    </h1>
-
-    <!-- Geschenk 1 -->
-    <div style="position:absolute; top:34%; left:8%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">01</div>
-        <a href="01DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_01.png" style="width:100%;">
+    <!-- 01 -->
+    <div class="reihe">
+        <a class="tuerchen standard" href="01DezemberKatrin.html">
+            <img src="TagN01.png" alt="Tag 01">
         </a>
     </div>
 
-    <!-- Geschenk 2 -->
-    <div style="position:absolute; top:28%; left:28%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">02</div>
-        <a href="02DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_02.png" style="width:100%;">
+    <!-- 02 03 -->
+    <div class="reihe">
+        <a class="tuerchen standard" href="02DezemberKatrin.html">
+            <img src="TagN02.png" alt="Tag 02">
+        </a>
+
+        <a class="tuerchen standard" href="03DezemberKatrin.html">
+            <img src="TagN03.png" alt="Tag 03">
         </a>
     </div>
 
-    <!-- Geschenk 3 -->
-    <div style="position:absolute; top:36%; left:53%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">03</div>
-        <a href="03DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_03.png" style="width:100%;">
+    <!-- 04 05 06 -->
+    <div class="reihe">
+        <a class="tuerchen standard" href="04DezemberKatrin.html">
+            <img src="TagN04.png" alt="Tag 04">
+        </a>
+
+        <a class="tuerchen standard" href="05DezemberKatrin.html">
+            <img src="TagN05.png" alt="Tag 05">
+        </a>
+
+        <a class="tuerchen nikolaus" href="06DezemberKatrin.html">
+            <img src="TagN06Nikolaus.png" alt="Nikolaus">
         </a>
     </div>
 
-    <!-- Geschenk 4 -->
-    <div style="position:absolute; top:30%; left:78%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">04</div>
-        <a href="04DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_04.png" style="width:100%;">
+    <!-- 07 08 09 10 11 -->
+    <div class="reihe">
+        <a class="tuerchen standard" href="07DezemberKatrin.html">
+            <img src="TagN07.png" alt="Tag 07">
+        </a>
+
+        <a class="tuerchen standard" href="08DezemberKatrin.html">
+            <img src="TagN08.png" alt="Tag 08">
+        </a>
+
+        <a class="tuerchen standard" href="09DezemberKatrin.html">
+            <img src="TagN09.png" alt="Tag 09">
+        </a>
+
+        <a class="tuerchen standard" href="10DezemberKatrin.html">
+            <img src="TagN10.png" alt="Tag 10">
+        </a>
+
+        <a class="tuerchen standard" href="11DezemberKatrin.html">
+            <img src="TagN11.png" alt="Tag 11">
         </a>
     </div>
 
-    <!-- Geschenk 5 -->
-    <div style="position:absolute; top:50%; left:18%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">05</div>
-        <a href="05DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_05.png" style="width:100%;">
+    <!-- 12 13 14 15 16 17 18 -->
+    <div class="reihe">
+        <a class="tuerchen standard" href="12DezemberKatrin.html">
+            <img src="TagN12.png" alt="Tag 12">
+        </a>
+
+        <a class="tuerchen standard" href="13DezemberKatrin.html">
+            <img src="TagN13.png" alt="Tag 13">
+        </a>
+
+        <a class="tuerchen standard" href="14DezemberKatrin.html">
+            <img src="TagN14.png" alt="Tag 14">
+        </a>
+
+        <a class="tuerchen standard" href="15DezemberKatrin.html">
+            <img src="TagN15.png" alt="Tag 15">
+        </a>
+
+        <a class="tuerchen standard" href="16DezemberKatrin.html">
+            <img src="TagN16.png" alt="Tag 16">
+        </a>
+
+        <a class="tuerchen standard" href="17DezemberKatrin.html">
+            <img src="TagN17.png" alt="Tag 17">
+        </a>
+
+        <a class="tuerchen standard" href="18DezemberKatrin.html">
+            <img src="TagN18.png" alt="Tag 18">
         </a>
     </div>
 
-    <!-- Geschenk 6 Nikolaus -->
-    <div style="position:absolute; top:53%; left:39%; width:14%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">06</div>
-        <a href="06DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_06_Nikolaus.png" style="width:100%;">
+    <!-- 19 20 21 22 23 -->
+    <div class="reihe">
+        <a class="tuerchen standard" href="19DezemberKatrin.html">
+            <img src="TagN19.png" alt="Tag 19">
+        </a>
+
+        <a class="tuerchen standard" href="20DezemberKatrin.html">
+            <img src="TagN20.png" alt="Tag 20">
+        </a>
+
+        <a class="tuerchen standard" href="21DezemberKatrin.html">
+            <img src="TagN21.png" alt="Tag 21">
+        </a>
+
+        <a class="tuerchen standard" href="22DezemberKatrin.html">
+            <img src="TagN22.png" alt="Tag 22">
+        </a>
+
+        <a class="tuerchen standard" href="23DezemberKatrin.html">
+            <img src="TagN23.png" alt="Tag 23">
         </a>
     </div>
 
-    <!-- Geschenk 7 -->
-    <div style="position:absolute; top:49%; left:62%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">07</div>
-        <a href="07DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_07.png" style="width:100%;">
+    <!-- 24 -->
+    <div class="reihe">
+        <a class="tuerchen heiligabend" href="24DezemberKatrin.html">
+            <img src="TagN24Heiligabend.png" alt="Heiligabend">
         </a>
     </div>
 
-    <!-- Geschenk 8 -->
-    <div style="position:absolute; top:58%; left:82%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">08</div>
-        <a href="08DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_08.png" style="width:100%;">
-        </a>
-    </div>
-
-    <!-- Geschenk 09 -->
-    <div style="position:absolute; top:22%; left:16%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">09</div>
-        <a href="09DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_09.png" style="width:100%;">
-        </a>
-    </div>
-
-    <!-- Geschenk 10 -->
-    <div style="position:absolute; top:18%; left:66%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">10</div>
-        <a href="10DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_10.png" style="width:100%;">
-        </a>
-    </div>
-
-    <!-- Geschenk 11 -->
-    <div style="position:absolute; top:44%; left:37%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">11</div>
-        <a href="11DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_11.png" style="width:100%;">
-        </a>
-    </div>
-
-    <!-- Geschenk 12 -->
-    <div style="position:absolute; top:40%; left:73%; width:12%;">
-        <div style="position:absolute; top:-38px; width:100%; text-align:center; font-family:'Playfair Display', serif; font-size:32px; font-weight:bold; color:#f5d37a; text-shadow:2px 2px 6px black;">12</div>
-        <a href="12DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_12.png" style="width:100%;">
-        </a>
-    </div>
-    
 </div>
 
 </body>
-
 </html>
