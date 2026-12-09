@@ -1,1 +1,262 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>24 nette Momente – Winterwald Edition 2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Playfair Display', serif;
+    min-height:100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.18),
+            rgba(0,0,0,0.25)
+        ),
+        url("Winterwald_Edition_2026/Hintergruende/Hintergrund_Startseite_Winterwald.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+}
+
+.page{
+    width:100%;
+    max-width:900px;
+    margin:0 auto;
+    padding:24px 16px 50px;
+}
+
+h1{
+    text-align:center;
+    font-size:clamp(2rem,6vw,3.5rem);
+    font-weight:700;
+    margin-bottom:40px;
+    text-shadow:
+        0 0 8px rgba(0,0,0,0.7),
+        0 0 16px rgba(0,0,0,0.5);
+}
+
+.calendar-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:22px;
+    justify-items:center;
+    align-items:center;
+}
+
+.calendar-grid a{
+    display:block;
+    transition:
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+.calendar-grid a:hover{
+    transform:scale(1.08);
+    filter:drop-shadow(0 0 18px rgba(255,255,255,0.55));
+}
+
+.calendar-grid img{
+    width:100%;
+    max-width:150px;
+    height:auto;
+    display:block;
+    filter:drop-shadow(0 8px 15px rgba(0,0,0,0.45));
+}
+
+/* Leichte natürliche Drehungen */
+
+.d01 { transform:rotate(-4deg); }
+.d02 { transform:rotate(3deg); }
+.d03 { transform:rotate(-2deg); }
+.d04 { transform:rotate(4deg); }
+
+.d05 { transform:rotate(-3deg); }
+.d06 { transform:rotate(2deg) scale(1.18); }
+.d07 { transform:rotate(-5deg); }
+.d08 { transform:rotate(3deg); }
+
+.d09 { transform:rotate(2deg); }
+.d10 { transform:rotate(-4deg); }
+.d11 { transform:rotate(4deg); }
+.d12 { transform:rotate(-2deg); }
+
+.d13 { transform:rotate(3deg); }
+.d14 { transform:rotate(-3deg); }
+.d15 { transform:rotate(5deg); }
+.d16 { transform:rotate(-4deg); }
+
+.d17 { transform:rotate(2deg); }
+.d18 { transform:rotate(-2deg); }
+.d19 { transform:rotate(4deg); }
+.d20 { transform:rotate(-5deg); }
+
+.d21 { transform:rotate(3deg); }
+.d22 { transform:rotate(-3deg); }
+.d23 { transform:rotate(2deg); }
+.d24 { transform:rotate(-2deg) scale(1.24); }
+
+/* Handy */
+
+@media (max-width:700px){
+
+    .page{
+        padding:20px 12px 40px;
+    }
+
+    .calendar-grid{
+        gap:18px;
+    }
+
+    .calendar-grid img{
+        max-width:130px;
+    }
+}
+
+/* Sehr kleine Displays */
+
+@media (max-width:480px){
+
+    .calendar-grid{
+        gap:14px;
+    }
+
+    .calendar-grid img{
+        max-width:105px;
+    }
+
+    .d06{
+        transform:rotate(2deg) scale(1.15);
+    }
+
+    .d24{
+        transform:rotate(-2deg) scale(1.20);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <h1>24 nette Momente</h1>
+
+    <div class="calendar-grid">
+
+        <a href="01DezemberKatrin.html" class="d01">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_01.png" alt="">
+        </a>
+
+        <a href="02DezemberKatrin.html" class="d02">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_02.png" alt="">
+        </a>
+
+        <a href="03DezemberKatrin.html" class="d03">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_03.png" alt="">
+        </a>
+
+        <a href="04DezemberKatrin.html" class="d04">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_04.png" alt="">
+        </a>
+
+        <a href="05DezemberKatrin.html" class="d05">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_05.png" alt="">
+        </a>
+
+        <a href="06DezemberKatrin.html" class="d06">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_06_Nikolaus.png" alt="">
+        </a>
+
+        <a href="07DezemberKatrin.html" class="d07">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_07.png" alt="">
+        </a>
+
+        <a href="08DezemberKatrin.html" class="d08">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_08.png" alt="">
+        </a>
+
+        <a href="09DezemberKatrin.html" class="d09">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_09.png" alt="">
+        </a>
+
+        <a href="10DezemberKatrin.html" class="d10">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_10.png" alt="">
+        </a>
+
+        <a href="11DezemberKatrin.html" class="d11">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_11.png" alt="">
+        </a>
+
+        <a href="12DezemberKatrin.html" class="d12">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_12.png" alt="">
+        </a>
+
+        <a href="13DezemberKatrin.html" class="d13">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_13.png" alt="">
+        </a>
+
+        <a href="14DezemberKatrin.html" class="d14">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_14.png" alt="">
+        </a>
+
+        <a href="15DezemberKatrin.html" class="d15">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_15.png" alt="">
+        </a>
+
+        <a href="16DezemberKatrin.html" class="d16">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_16.png" alt="">
+        </a>
+
+        <a href="17DezemberKatrin.html" class="d17">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_17.png" alt="">
+        </a>
+
+        <a href="18DezemberKatrin.html" class="d18">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_18.png" alt="">
+        </a>
+
+        <a href="19DezemberKatrin.html" class="d19">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_19.png" alt="">
+        </a>
+
+        <a href="20DezemberKatrin.html" class="d20">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_20.png" alt="">
+        </a>
+
+        <a href="21DezemberKatrin.html" class="d21">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_21.png" alt="">
+        </a>
+
+        <a href="22DezemberKatrin.html" class="d22">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_22.png" alt="">
+        </a>
+
+        <a href="23DezemberKatrin.html" class="d23">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_23.png" alt="">
+        </a>
+
+        <a href="24DezemberKatrin.html" class="d24">
+            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_24_Heiligabend.png" alt="">
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
