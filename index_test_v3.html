@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
+
 *{
     margin:0;
     padding:0;
@@ -16,12 +17,13 @@
 }
 
 body{
-    font-family:'Playfair Display', serif;
+    font-family:'Playfair Display',serif;
     min-height:100vh;
 
     background-image:url("Winterwald_Edition_2026/Hintergruende/Hintergrund_Startseite_Winterwald.jpg");
     background-size:cover;
     background-position:center;
+    background-repeat:no-repeat;
     background-attachment:fixed;
 
     display:flex;
@@ -30,33 +32,43 @@ body{
 }
 
 h1{
-    margin-top:30px;
-    margin-bottom:30px;
-    color:white;
-    text-shadow:0 0 15px rgba(0,0,0,0.7);
-    font-size:2.8rem;
+    margin-top:18px;
+    margin-bottom:12px;
+
+    font-size:2.2rem;
+    font-weight:700;
+
+    color:#f2d28b;
+
+    text-shadow:
+    0 0 8px rgba(255,220,120,0.45),
+    0 0 20px rgba(255,220,120,0.25),
+    0 3px 8px rgba(0,0,0,0.6);
+
     text-align:center;
 }
 
 .baum{
-    width:min(1400px,95%);
+    width:100%;
     display:flex;
     flex-direction:column;
     align-items:center;
-    gap:22px;
-    padding-bottom:50px;
+
+    gap:10px;
+
+    padding-bottom:20px;
 }
 
 .reihe{
     display:flex;
     justify-content:center;
     align-items:center;
-    gap:18px;
+    gap:12px;
 }
 
 .tuerchen{
     display:block;
-    transition:transform .25s ease;
+    transition:0.25s;
 }
 
 .tuerchen:hover{
@@ -70,58 +82,73 @@ h1{
 }
 
 .standard{
-    width:95px;
+    width:86px;
 }
 
 .nikolaus{
-    width:125px;
+    width:118px;
 }
 
 .heiligabend{
-    width:160px;
+    width:145px;
 }
 
-@media (max-width:900px){
+/* leichte natürliche Drehungen */
 
-    .standard{
-        width:78px;
-    }
-
-    .nikolaus{
-        width:105px;
-    }
-
-    .heiligabend{
-        width:135px;
-    }
-
-    .reihe{
-        gap:10px;
-    }
-}
+.d1{transform:rotate(-3deg);}
+.d2{transform:rotate(2deg);}
+.d3{transform:rotate(-2deg);}
+.d4{transform:rotate(3deg);}
+.d5{transform:rotate(-1deg);}
+.d6{transform:rotate(2deg);}
+.d7{transform:rotate(-2deg);}
+.d8{transform:rotate(1deg);}
+.d9{transform:rotate(-3deg);}
+.d10{transform:rotate(2deg);}
+.d11{transform:rotate(-1deg);}
+.d12{transform:rotate(3deg);}
+.d13{transform:rotate(-2deg);}
+.d14{transform:rotate(2deg);}
+.d15{transform:rotate(-1deg);}
+.d16{transform:rotate(3deg);}
+.d17{transform:rotate(-2deg);}
+.d18{transform:rotate(2deg);}
+.d19{transform:rotate(-3deg);}
+.d20{transform:rotate(1deg);}
+.d21{transform:rotate(-2deg);}
+.d22{transform:rotate(2deg);}
+.d23{transform:rotate(-1deg);}
+.d24{transform:rotate(2deg);}
 
 @media (max-width:600px){
 
     h1{
-        font-size:2rem;
+        font-size:1.8rem;
+        margin-top:12px;
+        margin-bottom:8px;
     }
 
-    .standard{
-        width:65px;
-    }
-
-    .nikolaus{
-        width:90px;
-    }
-
-    .heiligabend{
-        width:120px;
+    .baum{
+        gap:6px;
     }
 
     .reihe{
         gap:8px;
     }
+
+    .standard{
+        width:72px;
+    }
+
+    .nikolaus{
+        width:100px;
+    }
+
+    .heiligabend{
+        width:122px;
+    }
 }
+
 </style>
 </head>
 
@@ -131,115 +158,125 @@ h1{
 
 <div class="baum">
 
-    <div class="reihe">
-        <a class="tuerchen standard" href="01DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_01.png" alt="">
-        </a>
-    </div>
+<div class="reihe">
+<a class="tuerchen standard d1" href="01DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_01.png" alt="">
+</a>
+</div>
 
-    <div class="reihe">
-        <a class="tuerchen standard" href="02DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_02.png" alt="">
-        </a>
+<div class="reihe">
 
-        <a class="tuerchen standard" href="03DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_03.png" alt="">
-        </a>
-    </div>
+<a class="tuerchen standard d2" href="02DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_02.png" alt="">
+</a>
 
-    <div class="reihe">
-        <a class="tuerchen standard" href="04DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_04.png" alt="">
-        </a>
+<a class="tuerchen standard d3" href="03DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_03.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="05DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_05.png" alt="">
-        </a>
+</div>
 
-        <a class="tuerchen nikolaus" href="06DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_06_Nikolaus.png" alt="">
-        </a>
-    </div>
+<div class="reihe">
 
-    <div class="reihe">
-        <a class="tuerchen standard" href="07DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_07.png" alt="">
-        </a>
+<a class="tuerchen standard d4" href="04DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_04.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="08DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_08.png" alt="">
-        </a>
+<a class="tuerchen standard d5" href="05DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_05.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="09DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_09.png" alt="">
-        </a>
+<a class="tuerchen nikolaus d6" href="06DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_06_Nikolaus.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="10DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_10.png" alt="">
-        </a>
+</div>
 
-        <a class="tuerchen standard" href="11DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_11.png" alt="">
-        </a>
-    </div>
+<div class="reihe">
 
-    <div class="reihe">
-        <a class="tuerchen standard" href="12DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_12.png" alt="">
-        </a>
+<a class="tuerchen standard d7" href="07DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_07.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="13DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_13.png" alt="">
-        </a>
+<a class="tuerchen standard d8" href="08DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_08.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="14DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_14.png" alt="">
-        </a>
+<a class="tuerchen standard d9" href="09DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_09.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="15DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_15.png" alt="">
-        </a>
+<a class="tuerchen standard d10" href="10DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_10.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="16DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_16.png" alt="">
-        </a>
+<a class="tuerchen standard d11" href="11DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_11.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="17DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_17.png" alt="">
-        </a>
+</div>
 
-        <a class="tuerchen standard" href="18DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_18.png" alt="">
-        </a>
-    </div>
+<div class="reihe">
 
-    <div class="reihe">
-        <a class="tuerchen standard" href="19DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_19.png" alt="">
-        </a>
+<a class="tuerchen standard d12" href="12DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_12.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="20DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_20.png" alt="">
-        </a>
+<a class="tuerchen standard d13" href="13DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_13.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="21DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_21.png" alt="">
-        </a>
+<a class="tuerchen standard d14" href="14DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_14.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="22DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_22.png" alt="">
-        </a>
+<a class="tuerchen standard d15" href="15DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_15.png" alt="">
+</a>
 
-        <a class="tuerchen standard" href="23DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_23.png" alt="">
-        </a>
-    </div>
+<a class="tuerchen standard d16" href="16DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_16.png" alt="">
+</a>
 
-    <div class="reihe">
-        <a class="tuerchen heiligabend" href="24DezemberKatrin.html">
-            <img src="Winterwald_Edition_2026/Geschenke/Tag_N_24_Heiligabend.png" alt="">
-        </a>
-    </div>
+<a class="tuerchen standard d17" href="17DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_17.png" alt="">
+</a>
+
+<a class="tuerchen standard d18" href="18DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_18.png" alt="">
+</a>
+
+</div>
+
+<div class="reihe">
+
+<a class="tuerchen standard d19" href="19DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_19.png" alt="">
+</a>
+
+<a class="tuerchen standard d20" href="20DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_20.png" alt="">
+</a>
+
+<a class="tuerchen standard d21" href="21DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_21.png" alt="">
+</a>
+
+<a class="tuerchen standard d22" href="22DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_22.png" alt="">
+</a>
+
+<a class="tuerchen standard d23" href="23DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_23.png" alt="">
+</a>
+
+</div>
+
+<div class="reihe">
+<a class="tuerchen heiligabend d24" href="24DezemberKatrin.html">
+<img src="Winterwald_Edition_2026/Geschenke/Tag_N_24_Heiligabend.png" alt="">
+</a>
+</div>
 
 </div>
 
