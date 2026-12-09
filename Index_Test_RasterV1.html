@@ -259,5 +259,131 @@ h1{
 
 </div>
 
+<div id="winterwaldModal" style="
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(4px);
+z-index:9999;
+justify-content:center;
+align-items:center;
+padding:20px;
+">
+
+    <div style="
+    max-width:420px;
+    width:100%;
+    background:rgba(17,45,34,0.95);
+    border:2px solid rgba(233,210,162,0.5);
+    border-radius:20px;
+    padding:28px;
+    text-align:center;
+    color:#f5ecd8;
+    box-shadow:0 0 40px rgba(0,0,0,0.5);
+    ">
+
+        <div style="
+        font-size:2rem;
+        margin-bottom:12px;
+        ">
+            🌲✨
+        </div>
+
+        <div id="winterwaldText" style="
+        font-size:1.15rem;
+        line-height:1.6;
+        margin-bottom:22px;
+        ">
+        </div>
+
+        <button id="winterwaldClose" style="
+        font-family:'Playfair Display', serif;
+        font-size:1rem;
+        padding:10px 22px;
+        border:none;
+        border-radius:12px;
+        background:#e9d2a2;
+        color:#1a1a1a;
+        cursor:pointer;
+        ">
+            Bis morgen 💛
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+const winterwaldTexte = [
+"🌙 Psst ... dieses Türchen schläft noch.",
+"🎁 Dieses Geschenk träumt noch von Weihnachten.",
+"✨ Die Sterne flüstern: Noch nicht heute.",
+"🌲 Der Winterwald bewacht dieses Türchen noch.",
+"❄️ Die Magie dieses Tages ist noch nicht erwacht.",
+"🦌 Die Waldtiere haben die Überraschung noch versteckt.",
+"🎄 Morgen wartet hier ein neuer netter Moment auf dich.",
+"⭐ Dieses Türchen öffnet sich erst zu seiner Zeit.",
+"✨ Vorfreude ist auch ein kleines Geschenk.",
+"🌙 Dieses Türchen kuschelt sich noch in seinen Winterschlaf.",
+"❄️ Der Zauber dieses Tages braucht noch etwas Zeit.",
+"🎁 Manchmal macht das Warten die Überraschung noch schöner.",
+"🌲 Ein paar Stunden Geduld und dieses Türchen wird erwachen.",
+"⭐ Heute darfst du noch gespannt bleiben.",
+"🎄 Das Christkind hat dieses Türchen noch nicht freigegeben."
+];
+
+document.querySelectorAll('.calendar-grid a').forEach(link => {
+
+    const datei = link.getAttribute('href');
+
+    const treffer = datei.match(/^(\d+)/);
+
+    if(!treffer) return;
+
+    const tuerchenTag = parseInt(treffer[1]);
+
+    link.addEventListener('click', function(event){
+
+        const heute = new Date();
+
+        const aktuellerTag = heute.getDate();
+
+        if(tuerchenTag > aktuellerTag){
+
+            event.preventDefault();
+
+            const text =
+                winterwaldTexte[
+                    Math.floor(Math.random() * winterwaldTexte.length)
+                ];
+
+            document.getElementById('winterwaldText').innerHTML = text;
+            document.getElementById('winterwaldModal').style.display = 'flex';
+        }
+
+    });
+
+});
+
+document.getElementById('winterwaldClose').addEventListener('click', function(){
+
+    document.getElementById('winterwaldModal').style.display = 'none';
+
+});
+
+document.getElementById('winterwaldModal').addEventListener('click', function(event){
+
+    if(event.target === this){
+
+        this.style.display = 'none';
+
+    }
+
+});
+
+</script>    
+    
 </body>
 </html>
