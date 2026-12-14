@@ -19,6 +19,7 @@ body {
 
 h1 {
     color: #f4d03f;
+    font-size: 2.2rem;
 }
 
 video {
@@ -26,15 +27,37 @@ video {
     border-radius: 12px;
 }
 
-.link-box {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 20px;
-    background-color: rgba(0,0,0,0.6);
-    color: #f4d03f;
+.aktionsleiste {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.aktionsgeschenk {
     text-decoration: none;
-    border: 1px solid #f4d03f;
-    border-radius: 10px;
+    color: white;
+    text-align: center;
+    width: 100px;
+}
+
+.aktionsgeschenk img {
+    width: 80px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.aktionsgeschenk:hover img {
+    transform: scale(1.08);
+}
+
+.aktionsgeschenk span {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: #f4d03f;
 }
 </style>
 
@@ -48,17 +71,24 @@ video {
     <source src="../Videos/01DezemberFamilie.mp4" type="video/mp4">
 </video>
 
-<br><br>
+<div class="aktionsleiste">
 
-<a class="link-box" href="01DezemberFamilie_Bild.html">
-🖼 Erinnerungsbild ansehen
-</a>
+    <a class="aktionsgeschenk" href="01DezemberFamilie_Bild.html">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Erinnerungsbild.png" alt="Erinnerungsbild">
+        <span>Erinnerungsbild</span>
+    </a>
 
-<br><br>
+    <a class="aktionsgeschenk" href="#">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_VideoDownload.png" alt="Video speichern">
+        <span>Speichern</span>
+    </a>
 
-<a class="link-box" href="Index_Raster_Familie2026.html">
-🎄 Zurück zum Kalender
-</a>
+    <a class="aktionsgeschenk" href="Index_Raster_Familie2026.html">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Winterwald.png" alt="Zum Winterwald">
+        <span>Winterwald</span>
+    </a>
+
+</div>
 
 </body>
 
