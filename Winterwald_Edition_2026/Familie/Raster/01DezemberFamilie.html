@@ -6,6 +6,7 @@
 <title>Türchen 01</title>
 
 <style>
+
 body {
     background-image: url("../../Ressourcen/Hintergründe/Hintergrund_Standard.jpg");
     background-size: cover;
@@ -14,33 +15,33 @@ body {
     text-align: center;
     color: white;
     font-family: Arial, sans-serif;
-    padding: 15px;
+    padding: 10px;
 }
 
 h1 {
     color: #f4d03f;
-    font-size: 2rem;
-    margin-bottom: 3px;
+    font-size: 2.8rem;
+    margin-top: 10px;
+    margin-bottom: 0;
 }
 
 .untertitel {
     color: white;
-    font-size: 1rem;
-    margin-top: 0;
+    font-size: 1.25rem;
+    margin-top: 5px;
     margin-bottom: 10px;
 }
 
-.obere-reihe {
+.aktionsleiste {
     display: flex;
     justify-content: center;
-    gap: 10px;
-    margin-bottom: 5px;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
 }
 
-.untere-reihe {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 12px;
+.aktionsgeschenk {
+    text-decoration: none;
 }
 
 .aktionsgeschenk img {
@@ -54,9 +55,12 @@ h1 {
 }
 
 video {
-    max-width: 72%;
+    width: 100%;
+    max-width: 360px;
     border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
 }
+
 </style>
 
 </head>
@@ -67,27 +71,26 @@ video {
 
 <p class="untertitel">🎥 Die Erinnerung des Tages</p>
 
-<div class="obere-reihe">
+<div class="aktionsleiste">
 
     <a class="aktionsgeschenk" href="01DezemberFamilie_Bild.html">
-        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Erinnerungsbild.png" alt="Erinnerungsbild">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Erinnerungsbild.png"
+             alt="Erinnerungsbild">
     </a>
 
     <a class="aktionsgeschenk" href="#">
-        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_VideoDownload.png" alt="Video speichern">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_VideoDownload.png"
+             alt="Video speichern">
     </a>
-
-</div>
-
-<div class="untere-reihe">
 
     <a class="aktionsgeschenk" href="Index_Raster_Familie2026.html">
-        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Winterwald.png" alt="Zum Winterwald">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Winterwald.png"
+             alt="Zum Winterwald">
     </a>
 
 </div>
 
-<video controls width="800">
+<video controls>
     <source src="../Videos/01DezemberFamilie.mp4" type="video/mp4">
 </video>
 
