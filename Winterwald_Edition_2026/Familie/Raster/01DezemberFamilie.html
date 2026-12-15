@@ -19,42 +19,43 @@ body {
 
 h1 {
     color: #f4d03f;
-    font-size: 2.2rem;
+    font-size: 2.4rem;
     margin-bottom: 5px;
 }
 
 .untertitel {
     color: white;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     margin-top: 0;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
 }
 
-video {
-    max-width: 90%;
-    border-radius: 12px;
-}
-
-.aktionsleiste {
+.obere-reihe {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 15px;
-    margin-top: 10px;
+    gap: 25px;
+    margin-bottom: 10px;
 }
 
-.aktionsgeschenk {
-    text-decoration: none;
+.untere-reihe {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
 }
 
 .aktionsgeschenk img {
-    width: 100px;
+    width: 140px;
     height: auto;
     transition: transform 0.3s ease;
 }
 
 .aktionsgeschenk:hover img {
-    transform: scale(1.08);
+    transform: scale(1.05);
+}
+
+video {
+    max-width: 85%;
+    border-radius: 12px;
 }
 </style>
 
@@ -66,11 +67,7 @@ video {
 
 <p class="untertitel">🎥 Die Erinnerung des Tages</p>
 
-<video controls width="800">
-    <source src="../Videos/01DezemberFamilie.mp4" type="video/mp4">
-</video>
-
-<div class="aktionsleiste">
+<div class="obere-reihe">
 
     <a class="aktionsgeschenk" href="01DezemberFamilie_Bild.html">
         <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Erinnerungsbild.png" alt="Erinnerungsbild">
@@ -80,11 +77,19 @@ video {
         <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_VideoDownload.png" alt="Video speichern">
     </a>
 
+</div>
+
+<div class="untere-reihe">
+
     <a class="aktionsgeschenk" href="Index_Raster_Familie2026.html">
         <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Winterwald.png" alt="Zum Winterwald">
     </a>
 
 </div>
+
+<video controls width="800">
+    <source src="../Videos/01DezemberFamilie.mp4" type="video/mp4">
+</video>
 
 </body>
 
