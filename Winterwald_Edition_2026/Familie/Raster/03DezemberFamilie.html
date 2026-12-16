@@ -6,6 +6,7 @@
 <title>Türchen 03</title>
 
 <style>
+
 body {
     background-image: url("../../Ressourcen/Hintergründe/Hintergrund_Standard.jpg");
     background-size: cover;
@@ -14,50 +15,87 @@ body {
     text-align: center;
     color: white;
     font-family: Arial, sans-serif;
-    padding: 20px;
+    padding: 2px;
 }
 
 h1 {
     color: #f4d03f;
+    font-size: 2.8rem;
+    margin-top: 0;
+    margin-bottom: -6px;
 }
 
-img {
-    max-width: 90%;
-    border-radius: 12px;
+.untertitel {
+    color: white;
+    font-size: 1.55rem;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: -10px;
 }
 
-.link-box {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 20px;
-    background-color: rgba(0,0,0,0.6);
-    color: #f4d03f;
+.aktionsleiste {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    margin-top: -18px;
+    margin-bottom: -18px;
+}
+
+.aktionsgeschenk {
     text-decoration: none;
-    border: 1px solid #f4d03f;
-    border-radius: 10px;
 }
+
+.aktionsgeschenk img {
+    width: 320px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.aktionsgeschenk:hover img {
+    transform: scale(1.05);
+}
+
+video {
+    width: 100%;
+    max-width: 760px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
 </style>
 
 </head>
 
 <body>
 
-<h1>Türchen 03</h1>
+<h1>Türchen 02</h1>
 
-<img src="../Ursprungsbilder/03DezemberFamilie_Ursprung_2026.png"
-     alt="Türchen 03 Erinnerungsbild">
+<p class="untertitel">🎥 Das Adventsvideo</p>
 
-<br><br>
+<div class="aktionsleiste">
 
-<a class="link-box" href="03DezemberFamilie.html">
-🎥 Zurück zum Video
-</a>
+    <a class="aktionsgeschenk" href="03DezemberFamilie_Bild.html">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Erinnerungsbild.png"
+             alt="Erinnerungsbild">
+    </a>
 
-<br><br>
+    <a class="aktionsgeschenk" href="#">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_VideoDownload.png"
+             alt="Video speichern">
+    </a>
 
-<a class="link-box" href="Index_Raster_Familie2026.html">
-🎄 Zurück zum Kalender
-</a>
+    <a class="aktionsgeschenk" href="Index_Raster_Familie2026.html">
+        <img src="../../Ressourcen/Geschenke_Aktionen/Geschenk_Winterwald.png"
+             alt="Zum Winterwald">
+    </a>
+
+</div>
+
+<video controls>
+    <source src="../Videos/03DezemberFamilie.mp4"
+            type="video/mp4">
+</video>
 
 </body>
 
